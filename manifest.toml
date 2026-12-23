@@ -5,7 +5,7 @@ name = "chatGPT-web"
 description.en = "ChatGPT web interface using the OpenAI API"
 description.fr = "Interface Web ChatGPT utilisant l'API OpenAI"
 
-version = "2026.12.07~ynh1"
+version = "2026.12.14~ynh1"
 
 maintainers = []
 
@@ -41,8 +41,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/Niek/chatgpt-web/archive/d930f7823590bc64727e28fa3f75d1b0da8bd4e6.tar.gz"
-        sha256 = "7dd4b198d73f650f4105e8a4426134f6168762265aebc7be00b78bbf1fb317de"
+        url = "https://github.com/Niek/chatgpt-web/archive/f0dbef9acb9382c81a7787fae8291fcd12eb2e8f.tar.gz"
+        sha256 = "092b4919003605e43a5085f7a9cd3314e19e51eb5d732ae2a77999b9b7d94449"
         autoupdate.upstream = "https://github.com/Niek/chatgpt-web"
         autoupdate.strategy = "latest_github_commit"
 
